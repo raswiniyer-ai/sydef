@@ -33,7 +33,7 @@ Until one is set, the form validates and shows a note that no number is connecte
 ## Content to replace / confirm
 
 - Contact points on the Contact section: currently only "Kerala, India" — add phone, email, full address.
-- "Coming soon" product tiles (Garam Masala is dropped; product line is Chicken Masala, Meat Masala, Sambar Masala, Chilli Powder) — swap for real products as they launch, with their pack shots.
+- "Coming soon" product tiles (Meat Masala, Garam Masala, Sambar Powder, Chilli Powder) — swap for real products as they launch, with their pack shots.
 - Recipes — the three dishes use the Chicken Masala; edit freely.
 - No prices are shown anywhere; add them when you have them.
 
