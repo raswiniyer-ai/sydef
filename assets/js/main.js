@@ -76,6 +76,21 @@
   document.querySelectorAll("[data-view-product]").forEach(function (btn) {
     btn.addEventListener("click", function (e) {
       e.preventDefault();
+      var card = btn.closest(".product-card");
+      var m = document.getElementById("productModal");
+      if (card && m && card.dataset.name) {
+        var d = card.dataset;
+        var img = m.querySelector(".mp-media img");
+        if (img && d.img) { img.src = d.img; img.alt = "Reckon Cook " + d.name + " 100 g"; }
+        var box = m.querySelector(".modal-product");
+        if (box) box.setAttribute("aria-label", d.name + " details");
+        var t = m.querySelector(".mp-body h3");
+        if (t) t.textContent = d.name;
+        var s = m.querySelector(".mp-sub");
+        if (s) s.textContent = d.sub || "";
+        var p = m.querySelector(".mp-desc");
+        if (p) p.textContent = d.desc || "";
+      }
       openModal("productModal");
     });
   });
