@@ -1,16 +1,16 @@
 /* Reckon Cook — site styles */
 :root{
-  --red:#ea4e32;
-  --red-2:#ff6a52;
-  --red-3:#ad3a22;
+  --red:#891a20;
+  --red-2:#c21720;
+  --red-3:#6d1015;
   --gold:#d4a017;
   --gold-2:#f0c95a;
   --cream:#fffaf3;
   --cream-2:#f7efe4;
   --ink:#241512;
   --ink-2:#57453f;
-  --line:rgba(234,78,50,.14);
-  --shadow:0 18px 40px -20px rgba(150,45,25,.35);
+  --line:rgba(137,26,32,.14);
+  --shadow:0 18px 40px -20px rgba(74,10,14,.35);
   --radius:18px;
   --wrap:1160px;
 }
@@ -38,10 +38,10 @@ ul{margin:0; padding:0; list-style:none}
   font-weight:600; font-size:.95rem; transition:.2s ease; white-space:nowrap;
 }
 .btn-lg{padding:.9rem 1.6rem; font-size:1rem}
-.btn-red{background:var(--red); color:#fff; box-shadow:0 10px 24px -12px rgba(234,78,50,.8)}
+.btn-red{background:var(--red); color:#fff; box-shadow:0 10px 24px -12px rgba(137,26,32,.8)}
 .btn-red:hover{background:var(--red-2); transform:translateY(-1px)}
-.btn-ghost{background:transparent; color:var(--red); border-color:rgba(234,78,50,.3)}
-.btn-ghost:hover{background:rgba(234,78,50,.07)}
+.btn-ghost{background:transparent; color:var(--red); border-color:rgba(137,26,32,.3)}
+.btn-ghost:hover{background:rgba(137,26,32,.07)}
 .btn-gold{background:var(--gold); color:#2a1c00}
 .btn-gold:hover{background:var(--gold-2); transform:translateY(-1px)}
 .btn-block{width:100%}
@@ -72,8 +72,8 @@ ul{margin:0; padding:0; list-style:none}
 
 /* ---------- hero ---------- */
 .hero{position:relative; overflow:hidden; background:
-  radial-gradient(1200px 500px at 85% 10%, #c33d23 0%, transparent 60%),
-  linear-gradient(160deg,#c33d23 0%, #ea4e32 45%, #9e2f1a 100%);
+  radial-gradient(1200px 500px at 85% 10%, #a5202a 0%, transparent 60%),
+  linear-gradient(160deg,#7d161d 0%, #891a20 45%, #5c0e13 100%);
   color:#fff; padding:clamp(3rem,6vw,5.5rem) 0 clamp(3rem,5vw,4.5rem);
 }
 .hero-pattern{position:absolute; inset:0; opacity:.16;
@@ -164,7 +164,7 @@ ul{margin:0; padding:0; list-style:none}
 .recipe-card{background:#fff; border:1px solid var(--line); border-radius:var(--radius); overflow:hidden; display:flex; flex-direction:column}
 .recipe-card img{aspect-ratio:4/3; object-fit:cover}
 .recipe-body{padding:1.2rem 1.3rem 1.4rem}
-.recipe-time{display:inline-block; font-size:.72rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--red); background:rgba(234,78,50,.08); padding:.22rem .55rem; border-radius:999px}
+.recipe-time{display:inline-block; font-size:.72rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--red); background:rgba(137,26,32,.08); padding:.22rem .55rem; border-radius:999px}
 .recipe-body h3{margin:.6rem 0 .4rem}
 .recipe-body p{font-size:.9rem; color:var(--ink-2)}
 details{margin-top:.8rem; font-size:.88rem}
@@ -173,7 +173,7 @@ details ol{padding-left:1.2rem; margin:.6rem 0 0; color:var(--ink-2)}
 details ol li{margin-bottom:.35rem}
 
 /* ---------- dealers ---------- */
-.dealers{background:linear-gradient(140deg,#7d2614 0%, #c33d23 55%, #ea4e32 100%); color:#fff; padding:clamp(3rem,6vw,4.5rem) 0}
+.dealers{background:linear-gradient(140deg,#4f0c10 0%, #7d161d 55%, #891a20 100%); color:#fff; padding:clamp(3rem,6vw,4.5rem) 0}
 .dealers-in{display:grid; grid-template-columns:1fr 1fr; gap:3rem; align-items:center}
 .dealers h2{font-size:clamp(28px,3.4vw,42px); margin-bottom:.8rem}
 .dealers-copy p{color:#f0d8cd; max-width:46ch; margin-bottom:1.4rem}
@@ -192,14 +192,14 @@ input,select,textarea{
   font:inherit; font-weight:400; color:var(--ink); background:#fff;
   border:1px solid var(--line); border-radius:12px; padding:.7rem .85rem; width:100%;
 }
-input:focus,select:focus,textarea:focus{outline:2px solid rgba(234,78,50,.25); border-color:var(--red)}
+input:focus,select:focus,textarea:focus{outline:2px solid rgba(137,26,32,.25); border-color:var(--red)}
 .field-row{display:grid; grid-template-columns:1fr 1fr; gap:.8rem}
 .form-status{font-size:.85rem; min-height:1.2em}
 .form-status.ok{color:#1a7a3c}
 .form-status.err{color:#b3261e}
 
 /* ---------- footer ---------- */
-.site-footer{background:#2c1511; color:#edd9d2; padding:2.5rem 0 1.2rem}
+.site-footer{background:#2a0c0d; color:#edd9d2; padding:2.5rem 0 1.2rem}
 .footer-in{display:flex; justify-content:space-between; gap:2rem; flex-wrap:wrap; padding-bottom:1.6rem; border-bottom:1px solid rgba(255,255,255,.12)}
 .brand-light .brand-text strong{color:#fff}
 .brand-light .brand-text small{color:var(--gold-2)}
@@ -211,7 +211,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid rgba(234,78,50,.25); b
 .footer-bottom{display:flex; justify-content:space-between; gap:1rem; font-size:.78rem; color:#a88f88; padding-top:1rem; flex-wrap:wrap}
 
 /* ---------- FAB + modals ---------- */
-.fab{position:fixed; right:1.2rem; bottom:1.2rem; z-index:70; background:var(--red); color:#fff; border:0; border-radius:50%; width:70px; height:70px; font-size:.72rem; font-weight:700; line-height:1.1; box-shadow:0 14px 30px -10px rgba(234,78,50,.85)}
+.fab{position:fixed; right:1.2rem; bottom:1.2rem; z-index:70; background:var(--red); color:#fff; border:0; border-radius:50%; width:70px; height:70px; font-size:.72rem; font-weight:700; line-height:1.1; box-shadow:0 14px 30px -10px rgba(137,26,32,.85)}
 .fab:hover{background:var(--red-2); transform:translateY(-2px)}
 .modal{position:fixed; inset:0; z-index:100; display:none; align-items:center; justify-content:center; padding:1.2rem}
 .modal.open{display:flex}
